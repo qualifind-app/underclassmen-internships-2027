@@ -35,4 +35,14 @@ _Last checked: December 3, 2026. 18 roles. Always read the full posting; employe
 2. An AI model reads each posting once and records each stated requirement with an exact quote. A quote that doesn't appear in the posting is thrown out.
 3. Fixed rules (no AI) compare those requirements with a freshman and a sophomore CS profile. Roles with an unresolved mandatory eligibility condition are left out; roles whose postings state few eligibility restrictions are labeled **Few explicit restrictions** rather than counted as a confirmed match.
 
+## How we check internships
+
+We manually review the internships shown as matches for our freshman and sophomore launch profiles against the employer's original posting.
+
+On December 3, 2026, a second AI model assessed 10 sampled internships without seeing Qualifind's verdicts. The sample included six previously reviewed postings and four automated assessments. All 20 eligibility verdicts across the two student profiles agreed.
+
+This is preliminary evidence from a small sample. Some automated assessments still missed individual requirements.
+
+**Meets assessed requirements** means the posting's stated eligibility requirements fit the profile. **Few explicit restrictions** means few explicit eligibility restrictions were identified. Always read the full employer posting and confirm any outstanding requirements before applying.
+
 Spotted a mistake or a closed posting? Open an issue and we'll fix it.
