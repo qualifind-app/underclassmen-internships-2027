@@ -4,13 +4,12 @@ Every internship below was checked against its own posting: we read the stated r
 
 **Not a CS major, or want to check your own profile?** Use [Qualifind](https://app.qualifind.workers.dev): enter your graduation date, major and work authorization, and see which postings you qualify for and why. Free, no account, and your profile never leaves your browser.
 
-_Last checked: December 3, 2026. 18 roles. Always read the full posting; employers make the final call._
+_Last checked: December 3, 2026. 17 roles. Always read the full posting; employers make the final call._
 
 > **Early preview.** We're checking hundreds more postings right now; this list grows as each one is verified. Star or watch the repo to get updates.
 
 | Company | Role | Academic fit | Status | What the posting says | Apply |
 |---|---|---|---|---|---|
-| **Anduril Industries** | 2027 Flight Software Engineer Intern | Freshman & Sophomore | Meets assessed requirements | “Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.” | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007) |
 | **Apex** | Flight Software Engineering Internship (Summer 2027) | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a Bachelor’s or Master’s degree” | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3) |
 | **Astera Labs** | Applied AI Engineer Intern (Silicon Engineering) | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a degree in Computer Science, Electrical Engineering, Computer Engineering, or a related field.” | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005) |
 | **Atoms** | Robotics Software Engineer Intern | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a Bachelor’s or Master’s degree” | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8695475002) |
