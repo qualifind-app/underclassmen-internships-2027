@@ -4,13 +4,14 @@ Every internship below was checked against its own posting: we read the stated r
 
 **Not a CS major, or want to check your own profile?** Use [Qualifind](https://app.qualifind.workers.dev): enter your graduation date, major and work authorization, and see which postings you qualify for and why. Free, no account, and your profile never leaves your browser.
 
-_Last checked: December 3, 2026. 17 roles. Always read the full posting; employers make the final call._
+_Last checked: December 3, 2026. 18 roles. Always read the full posting; employers make the final call._
 
 > **Early preview.** We're checking hundreds more postings right now; this list grows as each one is verified. Star or watch the repo to get updates.
 
 | Company | Role | Academic fit | Status | What the posting says | Apply |
 |---|---|---|---|---|---|
 | **Apex** | Flight Software Engineering Internship (Summer 2027) | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a Bachelor’s or Master’s degree” | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3) |
+| **Arcesium** | Infrastructure Engineer Intern | Freshman & Sophomore | Few explicit restrictions | (no class-year, degree or major requirements stated) | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257199007) |
 | **Astera Labs** | Applied AI Engineer Intern (Silicon Engineering) | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a degree in Computer Science, Electrical Engineering, Computer Engineering, or a related field.” | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005) |
 | **Atoms** | Robotics Software Engineer Intern | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a Bachelor’s or Master’s degree” | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8695475002) |
 | **Auctor** | Software Engineering Intern | Freshman & Sophomore | Few explicit restrictions | “Join us in New York City for 10–12 weeks” | [Apply](https://jobs.ashbyhq.com/auctor/9d67c881-3ca7-4616-a059-e94c03e19607) |
