@@ -1,0 +1,38 @@
+# Summer 2027 Tech Internships Open to Freshmen & Sophomores
+
+Every internship below was checked against its own posting: we read the stated requirements (graduation window, class standing, degree level, major, work authorization, dates and on-site rules), every row was then re-read line by line against the posting, and we kept only US roles a **CS freshman or sophomore** who is free full-time from May to August 2027 isn't ruled out of. Each row quotes the employer's own words.
+
+**Not a CS major, or want to check your own profile?** Use [Qualifind](https://app.qualifind.workers.dev): enter your graduation date, major and work authorization, and see which postings you qualify for and why. Free, no account, and your profile never leaves your browser.
+
+_Last checked: December 3, 2026. 18 roles. Always read the full posting; employers make the final call._
+
+> **Early preview.** We're checking hundreds more postings right now; this list grows as each one is verified. Star or watch the repo to get updates.
+
+| Company | Role | Academic fit | Status | What the posting says | Apply |
+|---|---|---|---|---|---|
+| **Anduril Industries** | 2027 Flight Software Engineer Intern | Freshman & Sophomore | Meets assessed requirements | “Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.” | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007) |
+| **Apex** | Flight Software Engineering Internship (Summer 2027) | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a Bachelor’s or Master’s degree” | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3) |
+| **Astera Labs** | Applied AI Engineer Intern (Silicon Engineering) | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a degree in Computer Science, Electrical Engineering, Computer Engineering, or a related field.” | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005) |
+| **Atoms** | Robotics Software Engineer Intern | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a Bachelor’s or Master’s degree” | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8695475002) |
+| **Auctor** | Software Engineering Intern | Freshman & Sophomore | Few explicit restrictions | “Join us in New York City for 10–12 weeks” | [Apply](https://jobs.ashbyhq.com/auctor/9d67c881-3ca7-4616-a059-e94c03e19607) |
+| **Bandwidth** | Software Engineer Intern (Accounts) - Summer 2027 | Freshman & Sophomore | Meets assessed requirements | “You’re working towards a Bachelors degree in Computer Science, Computer Engineering or an equivalent course of study.” | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414448) |
+| **Bild AI** | AI/SWE Intern | Freshman & Sophomore | Few explicit restrictions | “SF-based for the course of the internship” | [Apply](https://jobs.ashbyhq.com/bild-ai/b333f0f7-0ca6-4509-8697-9303396b5364) |
+| **Bobyard** | Computer Vision Research Engineer - Intern  | Freshman & Sophomore | Meets assessed requirements | “Pursuing a BS, MS, or PhD in Computer Science, Electrical Engineering, or a related field” | [Apply](https://jobs.ashbyhq.com/bobyard/ae7aa71b-5ed2-4066-b173-fc0618f2ed8f) |
+| **Clockwork Systems** | Software Engineer Intern | Freshman & Sophomore | Meets assessed requirements | “degree programs in computer science, electrical engineering or related field” | [Apply](https://job-boards.greenhouse.io/clockworksystems/jobs/6174230004) |
+| **CTGT** | Software Engineering Intern (Summer 2027) | Freshman & Sophomore | Meets assessed requirements | “Pursuing a Bachelor's degree in Computer Science or a related technical field” | [Apply](https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155) |
+| **General Matter** | Summer 2027 Internship - Information Security Engineer | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing a Bachelor's, Master's, or PhD” | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5448019008) |
+| **Lumbermen's** | Software Developer Internship | Freshman & Sophomore | Meets assessed requirements | “Pursuing a degree in Computer Science, Software Engineering or related field.” | [Apply](https://job-boards.greenhouse.io/lumbermens/jobs/5474346008) |
+| **MongoDB** | 2027 - Software Engineering Intern, AMER | Sophomore | Meets assessed requirements | “Graduation date in Fall 2027, Spring 2028, Summer 2028, Fall 2028, Spring 2029 or Summer 2029.” | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8209134) |
+| **Neuralink** | Machine Learning Engineer Intern | Freshman & Sophomore | Few explicit restrictions | “I understand that this position requires me to work on-site.” | [Apply](https://boards.greenhouse.io/neuralink/jobs/6594261003?gh_jid=6594261003) |
+| **Nexus Cognitive** | Data Engineering Intern | Sophomore | Meets assessed requirements | “graduating between December 2027 and June 2029” | [Apply](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5) |
+| **Pinterest** | Software Engineer Intern 2027 (USA) | Sophomore | Meets assessed requirements | “On track to graduate by June 2029” | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=7838577) |
+| **Skydio** | Product Design Engineer Intern  | Freshman & Sophomore | Few explicit restrictions | (no class-year, degree or major requirements stated) | [Apply](https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f) |
+| **Together AI** | Technical Writer Intern, Developer Experience (Summer 2027) | Freshman & Sophomore | Meets assessed requirements | “graduating December 2027 or later” | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5271149007) |
+
+## How this list is made
+
+1. We collect internship postings directly from company job boards (Greenhouse, Lever, Ashby).
+2. An AI model reads each posting once and records each stated requirement with an exact quote. A quote that doesn't appear in the posting is thrown out.
+3. Fixed rules (no AI) compare those requirements with a freshman and a sophomore CS profile. Roles with an unresolved mandatory eligibility condition are left out; roles whose postings state few eligibility restrictions are labeled **Few explicit restrictions** rather than counted as a confirmed match.
+
+Spotted a mistake or a closed posting? Open an issue and we'll fix it.
