@@ -4,7 +4,7 @@ Every internship below was checked against its own posting: we read the stated r
 
 **Not a CS major, or want to check your own profile?** Use [Qualifind](https://app.qualifind.workers.dev): enter your graduation date, major and work authorization, and see which postings you qualify for and why. Free, no account, and your profile never leaves your browser.
 
-_Last checked: December 4, 2026. 38 roles. Always read the full posting; employers make the final call._
+_Last checked: December 4, 2026. 37 roles. Always read the full posting; employers make the final call._
 
 > **Early preview.** We're checking hundreds more postings right now; this list grows as each one is verified. Star or watch the repo to get updates.
 
@@ -44,7 +44,6 @@ _Last checked: December 4, 2026. 38 roles. Always read the full posting; employe
 | **Skydio** | Product Design Engineer Intern  | Freshman & Sophomore | Few explicit restrictions | (no class-year, degree or major requirements stated) | [Apply](https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f) |
 | **Squarepoint Capital** | Intern Quant Researcher | Freshman & Sophomore | Meets assessed requirements | “Quantitative background - includes degrees in Mathematics, Statistics, Econometrics, Financial Engineering, Operations Research, Computer Sc” | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) |
 | **Stevens Capital Management** | Developer Internship  | Freshman & Sophomore | Meets assessed requirements | “Pursuing an undergraduate or graduate level degree in Computer Science or Mathematics.” | [Apply](https://job-boards.greenhouse.io/scminternships/jobs/1146391) |
-| **Together AI** | Technical Writer Intern, Developer Experience (Summer 2027) | Freshman & Sophomore | Meets assessed requirements | “graduating December 2027 or later” | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5271149007) |
 | **Together AI** | Technical Writer Intern, Developer Experience (Summer 2027) | Freshman & Sophomore | Meets assessed requirements | “graduating December 2027 or later” | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5271149007) |
 | **Tower Research Capital** | Quantitative Developer Intern - Summer 2027 | Freshman & Sophomore | Meets assessed requirements | “Bachelor’s, Master’s, or PhD student” | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334) |
 | **Waymo** | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | Freshman & Sophomore | Meets assessed requirements | “Currently pursuing Bachelor's or Master's degree” | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8350832) |
